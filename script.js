@@ -1,7 +1,7 @@
 // 🔴 Replace with your Firebase config
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
+  apiKey: "AIzaSyCVDwL7VSz7qqN_7cdZNGxrY02yP6xUpP8",
+  authDomain: "feedback-de.firebaseapp.com",
   databaseURL: "https://YOUR_PROJECT-default-rtdb.firebaseio.com",
   projectId: "YOUR_PROJECT_ID"
 };
@@ -36,9 +36,9 @@ function escapeHtml(str) {
 
 // ── Send message ──────────────────────────────────
 function sendMessage() {
-  const name    = document.getElementById("name").value.trim();
+  const name = document.getElementById("name").value.trim();
   const message = document.getElementById("message").value.trim();
-  const btn     = document.querySelector("button");
+  const btn = document.querySelector("button");
   const btnText = document.getElementById("btn-text");
 
   if (!name || !message) return;
@@ -65,8 +65,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // ── Render messages ───────────────────────────────
 db.on("value", snapshot => {
-  const data  = snapshot.val();
-  const chat  = document.getElementById("chat");
+  const data = snapshot.val();
+  const chat = document.getElementById("chat");
   const count = document.getElementById("msg-count");
 
   if (!data) {
@@ -86,7 +86,7 @@ db.on("value", snapshot => {
   // Newest first
   keys.slice().reverse().forEach(id => {
     const { name, message } = data[id];
-    const color    = getColor(name);
+    const color = getColor(name);
     const initials = getInitials(name);
     html += `
       <div class="msg" style="--avatar-color:${color}">
