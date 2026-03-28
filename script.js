@@ -2,8 +2,8 @@
 const firebaseConfig = {
   apiKey: "AIzaSyCVDwL7VSz7qqN_7cdZNGxrY02yP6xUpP8",
   authDomain: "feedback-de.firebaseapp.com",
-  databaseURL: "https://YOUR_PROJECT-default-rtdb.firebaseio.com",
-  projectId: "YOUR_PROJECT_ID"
+  databaseURL: "https://feedback-de-default-rtdb.firebaseio.com",
+  projectId: "feedback-de"
 };
 
 firebase.initializeApp(firebaseConfig);
